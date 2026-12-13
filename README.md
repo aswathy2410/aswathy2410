@@ -3,9 +3,8 @@
 **AI/ML Engineer** based in Stockholm, Sweden. I build AI agents, RAG pipelines and LLM evaluation frameworks, and I turn data into decisions.
 
 - 🎓 M.Sc. in AI Engineering, Jönköping University
-- 💼 AI Enablement Engineer at Extenda Retail, building agents and automations with Claude, MCP and Atlassian Rovo
 - 🚗 Master's thesis at Volvo Cars: a Generative AI application for root cause analysis of Android Automotive OS logs (RAG, LlamaIndex, Qdrant)
-- 🛠️ 4+ years of software engineering and 6 years of Python
+- 🛠️ 4+ years of software engineering, 2 years in AI/Ml, and 6 years of Python
 - 🌱 Currently exploring: agentic workflows, LLM evaluation and Explainable AI
 
 ## Tech stack
